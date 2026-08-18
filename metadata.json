@@ -1,0 +1,6 @@
+{
+  "name": "Pharmacist Healthcare Consultation",
+  "description": "AI-powered pharmacist-guided healthcare navigation and medication-safety assessment application.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
