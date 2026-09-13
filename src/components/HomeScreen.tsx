@@ -130,44 +130,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         </div>
       </div>
 
-      {/* 2. Main Large Consultation Card */}
-      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B2545] to-[#163B66] text-white p-6 shadow-xl border border-[#0B2545]">
-        {/* Subtle decorative circles */}
-        <div className="absolute -right-8 -top-8 w-32 h-32 rounded-full bg-white/5 pointer-events-none" />
-        <div className="absolute right-4 bottom-2 w-24 h-24 rounded-full bg-[#2E7D5B]/20 pointer-events-none" />
-
-        <div className="relative z-10 space-y-3">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#2E7D5B]/30 border border-[#2E7D5B]/50 text-emerald-300 text-xs font-semibold">
-            <Sparkles size={14} />
-            <span>AI-Powered Pharmacist Navigation</span>
-          </div>
-
-          <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight text-white leading-tight">
-            Start a Health Consultation
-          </h2>
-
-          <p className="text-sm text-slate-200 font-normal leading-relaxed">
-            Tell us what you're experiencing and we'll guide you through a structured health assessment.
-          </p>
-
-          <div className="pt-2">
-            <button
-              id="btn-start-main-consultation"
-              onClick={onStartConsultation}
-              className="w-full py-3.5 px-5 rounded-2xl bg-[#2E7D5B] hover:bg-[#24664a] text-white font-bold text-sm tracking-wide shadow-md flex items-center justify-center gap-2 transition-all active:scale-[0.98]"
-            >
-              <span>START CONSULTATION</span>
-              <ArrowRight size={18} />
-            </button>
-          </div>
-
-          <p className="text-[11px] text-slate-300/80 italic text-center pt-1">
-            Designed to support healthcare decisions — not replace a doctor or pharmacist.
-          </p>
-        </div>
-      </div>
-
-      {/* 3. Unique Feature Spotlight Card: "Why Not This Drug?" */}
+      {/* 2. Unique Feature Spotlight Card: "Why Not This Drug?" */}
       <div className="bg-white rounded-3xl p-5 border border-[#EAF0F7] shadow-sm space-y-3">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
@@ -214,7 +177,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         </div>
       </div>
 
-      {/* 4. Clinical Assessment Modules Grid */}
+      {/* 3. Clinical Assessment Modules Grid (6 Features) */}
       <div className="space-y-3">
         <div className="flex items-center justify-between px-1">
           <h3 className="text-sm font-bold uppercase tracking-wider text-[#0B2545]">
@@ -256,6 +219,43 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               </button>
             );
           })}
+        </div>
+      </div>
+
+      {/* 4. Main Large Consultation Card (Placed after relevant info & modules) */}
+      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B2545] to-[#163B66] text-white p-6 shadow-xl border border-[#0B2545]">
+        {/* Subtle decorative circles */}
+        <div className="absolute -right-8 -top-8 w-32 h-32 rounded-full bg-white/5 pointer-events-none" />
+        <div className="absolute right-4 bottom-2 w-24 h-24 rounded-full bg-[#2E7D5B]/20 pointer-events-none" />
+
+        <div className="relative z-10 space-y-3">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#2E7D5B]/30 border border-[#2E7D5B]/50 text-emerald-300 text-xs font-semibold">
+            <Sparkles size={14} />
+            <span>AI-Powered Pharmacist Navigation</span>
+          </div>
+
+          <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight text-white leading-tight">
+            Start a Health Consultation
+          </h2>
+
+          <p className="text-sm text-slate-200 font-normal leading-relaxed">
+            Ready to consult? Tell us what you're experiencing and we'll guide you through a structured health assessment.
+          </p>
+
+          <div className="pt-2">
+            <button
+              id="btn-start-main-consultation"
+              onClick={onStartConsultation}
+              className="w-full py-3.5 px-5 rounded-2xl bg-[#2E7D5B] hover:bg-[#24664a] text-white font-bold text-sm tracking-wide shadow-md flex items-center justify-center gap-2 transition-all active:scale-[0.98]"
+            >
+              <span>START CONSULTATION</span>
+              <ArrowRight size={18} />
+            </button>
+          </div>
+
+          <p className="text-[11px] text-slate-300/80 italic text-center pt-1">
+            Designed to support healthcare decisions — not replace a doctor or pharmacist.
+          </p>
         </div>
       </div>
 
